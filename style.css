@@ -1,0 +1,18 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #0B162A; /* Bears navy */
+  color: white;
+}
+
+.pic {
+  width: 300px;
+}
+
+button {
+  background-color: #DC4405; /* Bears orange */
+  color: white;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+}
